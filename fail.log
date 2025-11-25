@@ -1,0 +1,4 @@
+2025-02-04 ERROR Packet drop detected on eth0
+2025-02-04 WARNING High latency observed: 240ms
+2025-02-04 CRITICAL VPN tunnel unstable
+2025-02-04 ERROR TCP retransmissions increased on port 443
